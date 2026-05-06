@@ -1,0 +1,48 @@
+Objective:
+To build a baseline system for classifying IT support tickets into categories using two different text representation methods: TF-IDF and Word2Vec.
+
+Methodology:
+
+Preprocessing: Applied tokenization, stop-word removal, and lemmatization to clean raw data.
+
+Models: Trained a Logistic Regression classifier on both TF-IDF matrices and averaged Word2Vec vectors.
+
+Performance Metrics:
+TF-IDF Baseline Accuracy: 0.8470944816053512
+
+                        precision    recall  f1-score   support
+
+               Access       0.91      0.86      0.88      1455
+Administrative rights       0.90      0.67      0.77       342
+           HR Support       0.84      0.83      0.84      2107
+             Hardware       0.80      0.88      0.84      2760
+     Internal Project       0.92      0.80      0.86       451
+        Miscellaneous       0.81      0.84      0.82      1400
+             Purchase       0.96      0.87      0.92       497
+              Storage       0.92      0.84      0.88       556
+             accuracy                           0.85      9568
+            macro avg       0.88      0.82      0.85      9568
+         weighted avg       0.85      0.85      0.85      9568
+
+Word2vec Accuracy:0.7849080267558528
+                       precision    recall  f1-score   support
+
+               Access       0.84      0.77      0.80      1455
+Administrative rights       0.74      0.52      0.61       342
+           HR Support       0.78      0.78      0.78      2107
+             Hardware       0.74      0.81      0.77      2760
+     Internal Project       0.85      0.77      0.81       451
+        Miscellaneous       0.74      0.77      0.76      1400
+             Purchase       0.94      0.88      0.91       497
+              Storage       0.89      0.83      0.86       556
+             accuracy                           0.78      9568
+            macro avg       0.81      0.77      0.79      9568
+         weighted avg       0.79      0.78      0.78      9568
+
+1. Development Environment ( Notebook):
+
+"The project was developed using Jupyter Notebook (.ipynb) to leverage its cell-based execution. This allowed for interactive debugging, immediate visualization of the preprocessing steps, and the ability to identify and fix errors quickly during the development of the NLP pipeline."
+
+2. User Interface Addition ( GUI):
+
+"A gui.py file has been implemented to enhance user experience. This interface provides an easy-to-use platform for testing the classification system, allowing users to input ticket descriptions and receive real-time predictions from the saved models without interacting with the source code."
